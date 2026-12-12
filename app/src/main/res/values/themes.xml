@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aura_bg">#07040F</color>
+    <color name="aura_icon_bg">#140A2A</color>
+
+    <style name="Theme.CaffeineAura" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/aura_bg</item>
+        <item name="android:colorBackground">@color/aura_bg</item>
+    </style>
+</resources>
